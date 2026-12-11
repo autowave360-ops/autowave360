@@ -1,0 +1,58 @@
+name: autowave
+description: "AutoWave: mechanics on demand, escrow wallet, recycling and AutoLearn."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.13.5
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+  flutter_map: ^8.3.2 # OpenStreetMap tiles, no Google billing
+  geolocator: ^14.1.1 # mechanic location while en route, "use my location"
+  intl: ^0.20.3 # naira and date formatting
+  latlong2: ^0.10.1
+  supabase_flutter: ^2.18.0 # auth, database, realtime, edge functions
+  url_launcher: ^6.3.3 # phone calls, directions, Paystack checkout
+  camera: ^0.12.1
+  image_picker: ^1.2.4
+  http: ^1.6.0
+  web_socket_channel: ^3.0.3
+  shared_preferences: ^2.5.6
+  google_sign_in: ^7.2.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/images/intro/
+    - assets/images/brand/
+
+  fonts:
+    - family: Archivo
+      fonts:
+        - asset: assets/fonts/Archivo-400.ttf
+          weight: 400
+        - asset: assets/fonts/Archivo-500.ttf
+          weight: 500
+        - asset: assets/fonts/Archivo-600.ttf
+          weight: 600
+        - asset: assets/fonts/Archivo-700.ttf
+          weight: 700
+        - asset: assets/fonts/Archivo-800.ttf
+          weight: 800
+    - family: ArchivoExpanded
+      fonts:
+        - asset: assets/fonts/ArchivoExpanded-700.ttf
+          weight: 700
+        - asset: assets/fonts/ArchivoExpanded-800.ttf
+          weight: 800
